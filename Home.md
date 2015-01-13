@@ -1,0 +1,4 @@
+Welcome to the static-flow wiki! I will try and keep track of my thoughts during the development process here.
+
+1/12/2015====
+I just implemented a simple music beat detector using the mimim library (did not commit). I does not work all that great. Because each user may want the gif frames to transition a very specific way, it might be better to abandon using a beat detector (at least at first). If a very accurate beat detector can be made down the line, that may work but I am still in prototype mode right now. I am going to implement a feature allowing sliding fingers across the screen to change frames. The time to show each frame will be recorded in order to later match it to a song.
